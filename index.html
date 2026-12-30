@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Check source coverage for licensed asbestos removalists across Australian states and territories.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Licensed asbestos removalists in Australia | AX4 Directory</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122e42;--muted:#526876;--teal:#006e66;--line:#dbe4e7}
+body{margin:0;color:var(--ink);font:16px/1.5 "Segoe UI",Arial,sans-serif;background:#fbfcfc}
+.wrap{width:min(1100px,90%);margin:auto}
+svg{height:1.23em;width:1.23em;stroke:currentColor;stroke-width:1.85;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button,summary,select{cursor:pointer}
+button,a{color:var(--teal);font-weight:600}
+button{background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #177eaf;outline-offset:3px}
+header{background:white;border-bottom:1px solid var(--line)}
+nav,.brand,.actions,.action,.date,.tools,.toolbar,h2,.detail,.status,footer{display:flex;align-items:center}
+nav,.toolbar,footer{justify-content:space-between}
+nav{height:76px}
+.brand{font-size:22px;font-weight:700;letter-spacing:-.8px;gap:9px}
+.brand b{font-size:25px;letter-spacing:-1.3px;font-weight:850}
+.brand svg{width:37px;height:37px;stroke:none}
+.actions{gap:28px}
+.action{font-size:14px;gap:8px;text-decoration:none}
+.action:hover{text-decoration:underline}
+.download{border:1px solid #93bdb9;border-radius:8px;padding:9px 15px}
+.download:hover{background:#eaf8f5;text-decoration:none}
+.hero{background:linear-gradient(105deg,#f0f9f7,#e2f5f3 65%,#d7f0ef);border-bottom:1px solid #cfe5e4}
+.intro{position:relative;padding:43px 0 44px}
+.hero img{position:absolute;width:52%;height:100%;right:-1%;top:0;object-fit:contain;object-position:100% 62%}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--teal);font-weight:750;text-transform:uppercase;letter-spacing:2px}
+.eyebrow:before{content:"";width:28px;height:3px;background:#0c8a7c}
+h1{font-size:clamp(38px,4.5vw,56px);line-height:1.055;letter-spacing:-.046em;margin:14px 0 18px}
+.date{gap:8px;font-size:14px;color:#3e5967}
+.date svg{color:var(--teal)}
+.notice{border:1px solid #edd9ac;border-radius:10px;display:flex;align-items:flex-start;gap:14px;background:#fffaed;padding:16px 20px;margin:28px 0 32px;font-size:15px;color:#594c35}
+.notice svg{color:#986307;width:22px;height:22px}
+.notice strong{display:block;font-size:16px;margin-bottom:2px;color:#44381f}
+h2{margin:0;font-size:26px;letter-spacing:-.75px;line-height:1.22;gap:12px}
+#count{background:#e4efef;color:#295e60;font-size:14px;border-radius:20px;letter-spacing:0;padding:4px 10px}
+.toolbar{gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.tools{gap:12px;font-size:14px}
+.tools label{position:relative;display:flex;align-items:center}
+.tools svg{position:absolute;left:14px;color:var(--muted);pointer-events:none}
+.tools .arrow{left:auto;right:11px;width:16px}
+input,select{border:1px solid #cddadd;border-radius:8px;background:white;height:43px}
+input{padding:0 12px 0 41px;width:265px;min-width:0}
+input::placeholder{color:#617382}
+select{appearance:none;padding:0 35px 0 15px;font-weight:500}
+.list{border-radius:12px;border:1px solid var(--line);background:white;box-shadow:0 2px 4px #1b394309}
+.grid{display:grid;grid-template-columns:45% 1fr auto;align-items:center;gap:12px;padding:0 24px}
+.head{border-radius:12px 12px 0 0;background:#f1f6f7;height:45px;font-size:11px;letter-spacing:1.25px;font-weight:700;color:#4e6674;text-transform:uppercase}
+details{border-top:1px solid var(--line)}
+summary{min-height:70px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover,details[open]{background:#f4faf9}
+details:last-of-type,details:last-of-type summary{border-radius:0 0 12px 12px}
+.place{display:flex;align-items:center;gap:16px;font-weight:600;letter-spacing:-.15px}
+.code{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:12px;letter-spacing:.4px;min-width:54px;height:32px;background:#e6f5f2;border:1px solid #cbe7e3;color:var(--teal);border-radius:6px;font-weight:700}
+.status{color:#465b69;gap:9px;font-size:14px}
+.status:before{content:"";background:#8596a0;height:8px;width:8px;border-radius:50%;flex:none}
+[data-kind="unavailable"] .status:before{background:#d4724c}
+[data-kind="guidance"] .status:before{background:#258898}
+.detail{color:var(--teal);font-weight:600;gap:8px;font-size:14px}
+details[open] .detail svg{transform:rotate(180deg)}
+.more{padding:0 24px 22px 94px;color:#445c69;font-size:15px}
+.more p{margin:0 0 8px;max-width:670px}
+.more a{display:inline-flex;align-items:center;gap:4px;text-underline-offset:3px}
+.more a svg{width:16px}
+#empty{padding:30px;text-align:center}
+#empty button{margin-left:10px;text-decoration:underline}
+footer{padding:24px 0 36px;color:var(--muted);font-size:13px;gap:12px;flex-wrap:wrap}
+dialog{max-width:min(92vw,520px);color:var(--ink);border:none;border-radius:16px;padding:30px;box-shadow:0 16px 40px #09233726}
+dialog::backdrop{background:#09233782}
+dialog p{color:#405866}
+dialog button{float:right;padding:4px}
+@media(max-width:900px){
+ .grid{grid-template-columns:43% 1fr auto;padding:0 16px}
+ .more{padding-left:16px}
+ .place{gap:10px}
+ .detail span{display:none}
+ .hero img{width:51%}
+ h2{font-size:23px}
+}
+@media(max-width:760px){
+ .toolbar,.tools{width:100%}
+ .tools label:first-child{flex:1;min-width:0}
+ input{width:100%}
+ .grid{grid-template-columns:1fr auto;gap:2px 8px;padding:14px 16px}
+ .place{display:contents}
+ .place .code{grid-area:1/1/3/2;justify-self:start}
+ .place .name,.status{margin-left:66px}
+ .status{grid-area:2/1;font-size:13px}
+ .name{grid-area:1/1}
+ .detail{grid-area:1/2/3/3}
+ .head{display:none}
+ details:first-of-type{border:0;border-radius:12px 12px 0 0}
+ .actions{gap:14px}
+ .brand{font-size:18px;gap:5px}
+ .brand b{font-size:21px}
+ .brand svg{width:30px}
+ nav{height:65px}
+ .intro{padding:30px 0}
+ h1{font-size:5.2vw}
+}
+@media(max-width:620px){
+ .intro{padding:26px 0 6px}
+ .hero img{position:static;display:block;width:90%;max-width:345px;height:auto;margin:4px auto 0}
+ h1{font-size:clamp(33px,9vw,43px);margin:10px 0 12px}
+ .eyebrow{font-size:10px}
+ .date{font-size:13px}
+ .notice{margin:18px 0 24px;font-size:14px;padding:14px;gap:10px}
+ .notice strong{font-size:15px}
+ .actions span,.tools label:first-child svg{display:none}
+ .action{padding:8px}
+ .actions{gap:6px}
+ .action svg{width:21px;height:21px}
+ .tools{gap:7px;font-size:13px}
+ input,select{padding-left:10px}
+ select{width:125px;padding-right:24px}
+ .grid{padding:14px 10px}
+ .place{font-size:15px}
+ .code{min-width:44px;font-size:11px}
+ .place .name,.status{margin-left:54px}
+ .status{font-size:12px;gap:6px}
+ .status:before{width:6px;height:6px}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.5"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+</svg>
+<header>
+ <nav class="wrap" aria-label="Directory information">
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#008376" d="M1 17 20 3l19 14v8L20 11 1 25Z"/><path fill="#164459" d="m6 25 14-10 14 10v11h-9V25H15v11H6Z"/></svg><b>AX4</b> Directory</div>
+  <div class="actions">
+   <button class="action" aria-label="About the data" title="About the data" onclick="document.querySelector('dialog').showModal()"><svg aria-hidden="true"><use href="#info"/></svg><span>About the data</span></button>
+   <a class="action download" aria-label="Download data (JSON)" title="Download data (JSON)" href="data.json" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Download data</span></a>
+  </div>
+ </nav>
+</header>
+<main>
+ <div class="hero">
+  <div class="wrap intro">
+   <div class="eyebrow">Australia</div>
+   <h1>Licensed asbestos<br>removalists</h1>
+   <div class="date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>Source snapshot <span aria-hidden="true">·</span> <time>30 Dec 2026 UTC</time></div>
+   <img src="assets/house.svg" alt="" width="660" height="320">
+  </div>
+ </div>
+ <section class="wrap" aria-labelledby="states">
+  <div class="notice">
+   <svg aria-hidden="true"><use href="#info"/></svg>
+   <div><strong>No current licences could be verified from this snapshot.</strong>Licensed removalists may still be available. Check with the relevant regulator before hiring.</div>
+  </div>
+  <div class="toolbar">
+   <h2 id="states">States and territories <span id="count" aria-live="polite">8</span></h2>
+   <div class="tools" hidden>
+    <label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Search state or territory" aria-label="Search by state, territory or abbreviation"></label>
+    <label><select aria-label="Filter by source status">
+     <option value="">All statuses</option><option value="guidance">Guidance only</option><option value="unavailable">Unavailable</option><option value="missing">No source</option>
+    </select><svg class="arrow" aria-hidden="true"><use href="#down"/></svg></label>
+   </div>
+  </div>
+  <div class="list">
+   <div class="grid head" aria-hidden="true"><span>State / Territory</span><span>Source status</span></div>
+<!-- rows -->
+   <details data-kind="guidance">
+    <summary class="grid">
+     <span class="place"><span class="code">ACT</span> <span class="name">Australian Capital Territory</span></span>
+     <span class="status">Guidance only</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The WorkSafe ACT homepage links to licensing information but contains no individual licence records.</p><a href="https://www.worksafe.act.gov.au/licensing-and-registration/asbestos-licensing" rel="noreferrer">WorkSafe ACT – Asbestos licensing<svg aria-hidden="true"><use href="#out"/></svg></a></div>
+   </details>
+   <details data-kind="unavailable">
+    <summary class="grid">
+     <span class="place"><span class="code">NSW</span> <span class="name">New South Wales</span></span>
+     <span class="status">source unavailable (HTTP 404)</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The request to www.safework.nsw.gov.au returned an error when the snapshot was collected. A separate NSW open data catalogue lists an API for asbestos and demolition licences. The catalogue contains no licence records.</p><a href="https://api.nsw.gov.au/Product/Index/31" rel="noreferrer">NSW API catalogue – Asbestos and Demolition<svg aria-hidden="true"><use href="#out"/></svg></a></div>
+   </details>
+   <details data-kind="missing">
+    <summary class="grid">
+     <span class="place"><span class="code">NT</span> <span class="name">Northern Territory</span></span>
+     <span class="status">No source supplied</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The snapshot includes no Northern Territory source. Licence coverage is unknown.</p></div>
+   </details>
+   <details data-kind="unavailable">
+    <summary class="grid">
+     <span class="place"><span class="code">QLD</span> <span class="name">Queensland</span></span>
+     <span class="status">source unavailable (HTTP 403)</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The request to www.worksafe.qld.gov.au returned an error when the snapshot was collected.</p></div>
+   </details>
+   <details data-kind="guidance">
+    <summary class="grid">
+     <span class="place"><span class="code">SA</span> <span class="name">South Australia</span></span>
+     <span class="status">Guidance only</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>Only part of the SafeWork SA homepage was saved. It links to the registers but the saved portion contains no individual licence records.</p><a href="https://www.safework.sa.gov.au/licence-and-registration/licence-holder-registers" rel="noreferrer">SafeWork SA – Licence holder registers<svg aria-hidden="true"><use href="#out"/></svg></a></div>
+   </details>
+   <details data-kind="unavailable">
+    <summary class="grid">
+     <span class="place"><span class="code">TAS</span> <span class="name">Tasmania</span></span>
+     <span class="status">source unavailable (HTTP 403)</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The request to worksafe.tas.gov.au returned an error when the snapshot was collected.</p></div>
+   </details>
+   <details data-kind="unavailable">
+    <summary class="grid">
+     <span class="place"><span class="code">VIC</span> <span class="name">Victoria</span></span>
+     <span class="status">source unavailable (HTTP 404)</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The request to www.worksafe.vic.gov.au returned an error when the snapshot was collected.</p></div>
+   </details>
+   <details data-kind="guidance">
+    <summary class="grid">
+     <span class="place"><span class="code">WA</span> <span class="name">Western Australia</span></span>
+     <span class="status">Guidance only</span>
+     <span class="detail"><span>Details</span><svg aria-hidden="true"><use href="#down"/></svg></span>
+    </summary>
+    <div class="more"><p>The WorkSafe WA homepage links to licensing information but contains no individual licence records.</p><a href="https://www.worksafe.wa.gov.au/find-assessor-or-licence-holder" rel="noreferrer">WorkSafe WA – Find an assessor or licence holder<svg aria-hidden="true"><use href="#out"/></svg></a></div>
+   </details>
+<!-- end rows -->
+   <div id="empty" hidden>No matching states or territories. <button>Clear filters</button></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap"><span>AX4 Directory · Australia</span><span>Independent directory · Licence status may change</span></footer>
+<dialog aria-labelledby="about">
+ <button aria-label="Close" onclick="this.closest('dialog').close()"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+ <h2 id="about">About the data</h2>
+ <p>This snapshot contains no individual removalist licence records. Source status describes the information available for each jurisdiction when the data was collected.</p>
+ <p><strong>Guidance only</strong> means the regulator page links to licensing information. The linked pages were not checked.</p>
+ <p><strong>Source unavailable</strong> means the regulator returned an error. HTTP 403 means access was denied and HTTP 404 means the page was not found.</p>
+ <p><strong>No source</strong> means the snapshot includes no source for that jurisdiction.</p>
+ <a href="data.json" download>Download snapshot (JSON)</a>
+</dialog>
+<script>
+const search = document.querySelector('input'), filter = document.querySelector('select');
+const rows = [...document.querySelectorAll('details')];
+const empty = document.querySelector('#empty');
+function update() {
+  let count = 0;
+  const term = search.value.trim().toLowerCase();
+  for (const row of rows) {
+    const place = row.querySelector('.place').textContent.toLowerCase();
+    row.hidden = !place.includes(term) || !!filter.value && row.dataset.kind !== filter.value;
+    if (!row.hidden) count++;
+  }
+  document.querySelector('#count').textContent = count;
+  empty.hidden = count !== 0;
+}
+search.addEventListener('input', update);
+filter.addEventListener('change', update);
+empty.querySelector('button').onclick = () => { search.value = filter.value = ''; update(); search.focus(); };
+document.querySelector('.tools').hidden = false;
+update();
+</script>
+</body>
+</html>

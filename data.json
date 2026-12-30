@@ -1,0 +1,191 @@
+{
+  "fetched_at": "2026-12-30T16:47:30+00:00",
+  "sources": {
+    "nsw_regulator": {
+      "label": "nsw_regulator",
+      "url": "https://www.safework.nsw.gov.au/licences-and-registrations/licensed-asbestos-removalists",
+      "http_code": "404",
+      "bytes": 147920,
+      "sha256": "1d64e5e2709b57385102003b702fffc806925f387fbed8a8eb6b2991e3bc81ff",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    "vic_regulator": {
+      "label": "vic_regulator",
+      "url": "https://www.worksafe.vic.gov.au/asbestos-licensing",
+      "http_code": "404",
+      "bytes": 371905,
+      "sha256": "6956e5d307cb15baee085c122542ed937231c0e693bfb7b44739308a21141fca",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    "qld_regulator": {
+      "label": "qld_regulator",
+      "url": "https://www.worksafe.qld.gov.au/",
+      "http_code": "403",
+      "bytes": 5064,
+      "sha256": "955f9ef3a051c2a21705a57be08ecc7f9c1b3671fa44aac1404d6f91c20da92f",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    "sa_regulator": {
+      "label": "sa_regulator",
+      "url": "https://www.safework.sa.gov.au/",
+      "http_code": "200",
+      "bytes": 349822,
+      "sha256": "8f7736f86895129f2adcb6184333566b2d005c898030308b06338afa4b6ad8bd",
+      "usable": true,
+      "stored_bytes": 200000,
+      "partial": true,
+      "stored_sha256": "99509ad518a8de1c6b920dc2ec99c477a88539d3f1924402121ca7289a653128"
+    },
+    "wa_regulator": {
+      "label": "wa_regulator",
+      "url": "https://www.commerce.wa.gov.au/worksafe",
+      "http_code": "200",
+      "bytes": 159513,
+      "sha256": "29c112caf477e627a454637a5b08b2a786aa1072fa4e9bb1ba23035c026e58cf",
+      "usable": true,
+      "stored_bytes": 159513,
+      "partial": false,
+      "stored_sha256": "29c112caf477e627a454637a5b08b2a786aa1072fa4e9bb1ba23035c026e58cf"
+    },
+    "tas_regulator": {
+      "label": "tas_regulator",
+      "url": "https://worksafe.tas.gov.au/",
+      "http_code": "403",
+      "bytes": 5048,
+      "sha256": "bde8cd2af50d0eb8ba1bb1a2287bf6fd4be48be76b3d3612b21a6e1be2217403",
+      "usable": false,
+      "note": "source unavailable - reported on the page, not assumed"
+    },
+    "act_regulator": {
+      "label": "act_regulator",
+      "url": "https://www.worksafe.act.gov.au/",
+      "http_code": "200",
+      "bytes": 112927,
+      "sha256": "4cb9a4aec67c7155c6bb04c96ebb250cf41c7946c0ea2fd473c3b898a15d2bf3",
+      "usable": true,
+      "stored_bytes": 112927,
+      "partial": false,
+      "stored_sha256": "4cb9a4aec67c7155c6bb04c96ebb250cf41c7946c0ea2fd473c3b898a15d2bf3"
+    },
+    "nsw_open_data": {
+      "label": "nsw_open_data",
+      "url": "https://data.nsw.gov.au/data/api/3/action/package_search?q=asbestos&rows=5",
+      "http_code": "200",
+      "bytes": 19557,
+      "sha256": "137d35eb8655f85d6b4613d066e7a33f77cce79ec3750710adc287338fd73955",
+      "usable": true,
+      "stored_bytes": 19557,
+      "partial": false,
+      "stored_sha256": "137d35eb8655f85d6b4613d066e7a33f77cce79ec3750710adc287338fd73955"
+    }
+  },
+  "states": [
+    {
+      "code": "ACT",
+      "name": "Australian Capital Territory",
+      "sources": [
+        "act_regulator"
+      ],
+      "removalists": [],
+      "kind": "guidance",
+      "status": "Guidance only",
+      "note": "The WorkSafe ACT homepage links to licensing information but contains no individual licence records.",
+      "link": {
+        "title": "WorkSafe ACT – Asbestos licensing",
+        "url": "https://www.worksafe.act.gov.au/licensing-and-registration/asbestos-licensing"
+      }
+    },
+    {
+      "code": "NSW",
+      "name": "New South Wales",
+      "sources": [
+        "nsw_regulator",
+        "nsw_open_data"
+      ],
+      "removalists": [],
+      "kind": "unavailable",
+      "status": "source unavailable (HTTP 404)",
+      "note": "The request to www.safework.nsw.gov.au returned an error when the snapshot was collected. A separate NSW open data catalogue lists an API for asbestos and demolition licences. The catalogue contains no licence records.",
+      "link": {
+        "title": "NSW API catalogue – Asbestos and Demolition",
+        "url": "https://api.nsw.gov.au/Product/Index/31"
+      }
+    },
+    {
+      "code": "NT",
+      "name": "Northern Territory",
+      "sources": [],
+      "removalists": [],
+      "kind": "missing",
+      "status": "No source supplied",
+      "note": "The snapshot includes no Northern Territory source. Licence coverage is unknown."
+    },
+    {
+      "code": "QLD",
+      "name": "Queensland",
+      "sources": [
+        "qld_regulator"
+      ],
+      "removalists": [],
+      "kind": "unavailable",
+      "status": "source unavailable (HTTP 403)",
+      "note": "The request to www.worksafe.qld.gov.au returned an error when the snapshot was collected."
+    },
+    {
+      "code": "SA",
+      "name": "South Australia",
+      "sources": [
+        "sa_regulator"
+      ],
+      "removalists": [],
+      "kind": "guidance",
+      "status": "Guidance only",
+      "note": "Only part of the SafeWork SA homepage was saved. It links to the registers but the saved portion contains no individual licence records.",
+      "link": {
+        "title": "SafeWork SA – Licence holder registers",
+        "url": "https://www.safework.sa.gov.au/licence-and-registration/licence-holder-registers"
+      }
+    },
+    {
+      "code": "TAS",
+      "name": "Tasmania",
+      "sources": [
+        "tas_regulator"
+      ],
+      "removalists": [],
+      "kind": "unavailable",
+      "status": "source unavailable (HTTP 403)",
+      "note": "The request to worksafe.tas.gov.au returned an error when the snapshot was collected."
+    },
+    {
+      "code": "VIC",
+      "name": "Victoria",
+      "sources": [
+        "vic_regulator"
+      ],
+      "removalists": [],
+      "kind": "unavailable",
+      "status": "source unavailable (HTTP 404)",
+      "note": "The request to www.worksafe.vic.gov.au returned an error when the snapshot was collected."
+    },
+    {
+      "code": "WA",
+      "name": "Western Australia",
+      "sources": [
+        "wa_regulator"
+      ],
+      "removalists": [],
+      "kind": "guidance",
+      "status": "Guidance only",
+      "note": "The WorkSafe WA homepage links to licensing information but contains no individual licence records.",
+      "link": {
+        "title": "WorkSafe WA – Find an assessor or licence holder",
+        "url": "https://www.worksafe.wa.gov.au/find-assessor-or-licence-holder"
+      }
+    }
+  ],
+  "coverage": "No current licences verified. Empty lists do not establish the absence of licensed removalists."
+}
